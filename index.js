@@ -6,7 +6,7 @@ const app = express()
 app.use(express.json())
 
 // Solve cors
-const frontend = process.env.FRONTEND  || 'http://localhost:3000'
+const frontend = process.env.FRONTEND
 console.log(frontend)
 app.use(cors({ credentials: true, origin: frontend}))
 
