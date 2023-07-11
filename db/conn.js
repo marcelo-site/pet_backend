@@ -1,7 +1,9 @@
 import mongoose from "mongoose";
 
+const MONGO_URL = process.env.MONGO_URL || 'mongodb://127.0.0.1:27017'
+const DB_NAME = process.env.DB_NAME || 'getapet'
 async function main() {
-    await mongoose.connect('mongodb://127.0.0.1:27017/getapet')
+    await mongoose.connect(`${MONGO_URL}/`, {dbName: DB_NAME})
     console.log('Conectou ao mongoose')
 }
 
