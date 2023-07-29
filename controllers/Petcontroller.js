@@ -57,7 +57,7 @@ export class PetController {
     static async getAll(req, res) {
         // const pets = await Pet.find().sort('-createdAt')
         // return res.status(200).json({ pets })
-        return res.status(200).json({ message: 'oi' })
+        return res.status(200).send('oi')
     }
 
     static async getAllUserPets(req, res) {
