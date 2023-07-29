@@ -19,9 +19,10 @@ app.use(express.static('public'))
 import { UserRotes } from './routes/UserRotes.js'
 import { PetRoutes } from './routes/PetRoutes.js'
 import { PetController } from './controllers/Petcontroller.js'
-app.use('/', PetController.hello)
+
 app.use('/users', UserRotes)
 app.use('/pets', PetRoutes )
+app.use('/', PetController.hello)
 
 const port = process.env.PORT || 3000
 app.listen(port)
