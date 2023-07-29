@@ -8,6 +8,7 @@ import jwt from 'jsonwebtoken'
 export class UserController {
     static async register(req, res) {
         const { name, email, phone, password, confirmpassword } = req.body
+        console.log(req.body)
 
         //validations
         if (!name) {
