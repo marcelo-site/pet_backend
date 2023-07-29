@@ -19,5 +19,5 @@ import { PetRoutes } from './routes/PetRoutes.js'
 app.use('/users', UserRotes)
 app.use('/pets', PetRoutes )
 
-const port = process.env.PORT || 5000
+const port = process.env.PORT || 3000
 app.listen(port)
