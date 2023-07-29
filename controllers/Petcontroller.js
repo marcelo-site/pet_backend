@@ -54,10 +54,13 @@ export class PetController {
         }
     }
 
+    static hello (req, res) {
+        return res.send('Hello')
+    }
+
     static async getAll(req, res) {
-        // const pets = await Pet.find().sort('-createdAt')
-        // return res.status(200).json({ pets })
-        return res.status(200).send('oi')
+        const pets = await Pet.find().sort('-createdAt')
+        return res.status(200).json({ pets })
     }
 
     static async getAllUserPets(req, res) {

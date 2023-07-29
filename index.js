@@ -11,6 +11,7 @@ app.use(express.json())
 // app.use(cors({ credentials: true, origin: frontend}))
 
 // Public folders for image
+console.log(process.env.MONGO_URL)
 app.use(express.static('public'))
 
 // Routes
@@ -18,7 +19,7 @@ app.use(express.static('public'))
 import { UserRotes } from './routes/UserRotes.js'
 import { PetRoutes } from './routes/PetRoutes.js'
 import { PetController } from './controllers/Petcontroller.js'
-app.use('/', PetController.getAll)
+app.use('/', PetController.hello)
 app.use('/users', UserRotes)
 app.use('/pets', PetRoutes )
 
