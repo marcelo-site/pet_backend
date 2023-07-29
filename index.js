@@ -14,10 +14,11 @@ app.use(express.json())
 app.use(express.static('public'))
 
 // Routes
-app.use('/', PetController.getAll)
+
 import { UserRotes } from './routes/UserRotes.js'
 import { PetRoutes } from './routes/PetRoutes.js'
 import { PetController } from './controllers/Petcontroller.js'
+app.use('/', PetController.getAll)
 app.use('/users', UserRotes)
 app.use('/pets', PetRoutes )
 
