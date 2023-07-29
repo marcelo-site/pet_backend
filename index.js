@@ -6,9 +6,9 @@ const app = express()
 app.use(express.json())
 
 // Solve cors
-const frontend = process.env.FRONTEND  || 'http://localhost:3000'
-console.log(frontend)
-app.use(cors({ credentials: true, origin: frontend}))
+// const frontend = process.env.FRONTEND  || 'http://localhost:3000'
+// console.log(frontend)
+// app.use(cors({ credentials: true, origin: frontend}))
 
 // Public folders for image
 app.use(express.static('public'))
